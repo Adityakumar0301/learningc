@@ -17,6 +17,7 @@ int main(){
         size++;
         k++;
     }
+    printf("%d",size);
 
     int left=0,right =size-1;
     while(left<right){
