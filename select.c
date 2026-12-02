@@ -15,7 +15,7 @@ int main(){
         a[min]=temp;
     }
 
-    for(int i = 0; i < 5; i++) {
+    for(int i = 0; i < n; i++) {
         printf("%d ", a[i]);
     }
 
